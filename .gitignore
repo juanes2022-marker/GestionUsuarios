@@ -1,0 +1,59 @@
+/# Visual Studio / .NET
+.vs/
+.vscode/
+.idea/
+
+# Build outputs
+bin/
+obj/
+publish/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+*.userprefs
+
+# NuGet
+packages/
+*.nupkg
+.nuget/
+
+# Test results
+TestResults/
+*.trx
+
+# Coverage and profiling
+*.coverage
+*.coveragexml
+coverage/
+
+# ASP.NET Core
+appsettings.Development.json
+secrets.json
+
+# Rider
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Others
+*.vspscc
+.vsconfig
+*/.publishsettings
+
+# Node (if any frontend tooling)
+node_modules/
+
+# Optional: lock files
+project.lock.json
+.project.assets.json
+
+# End of file
